@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070912">
+  <meta name="description" content="Interactive particle typography experience.">
+  <title>Particle Typography — V3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="intro" id="intro">
+    <div class="intro-content">
+
+        <h1>Xush kelibsan...</h1>
+
+        <p>
+            Iltimos, bemalol kir.
+            Bu sahifa sen uchun alohida tayyorlangan.
+        </p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Maxfiy kodni kiriting"
+        >
+
+        <button onclick="checkPassword()">
+            Kirish
+        </button>
+
+        <p id="error"></p>
+
+    </div>
+</div>
+  <main>
+    <section class="scene hero" id="home" aria-label="Particle typography intro">
+      <canvas id="particleCanvas" aria-label="Click to transform the particle text"></canvas>
+
+      <div class="hero-hint" aria-hidden="true">
+        <span>soʻzni almashtirish uchun bosing</span>
+        <span class="hint-line"></span>
+        <span class="scroll-label">pastga tush</span>
+      </div>
+    </section>
+
+    <!-- Keyingi sahifa kontentini shu section ichiga yozishingiz mumkin. -->
+    <section class="scene next-section" id="next">
+      <div class="section-index">02 <span>/</span> CONTINUE</div>
+      <div class="next-content">
+        <h4 class="ab-u">Meni kechir </h4>
+Iltimos, meni kechir. Seni xafa qilishni hech qachon istamagandim. Balki xatolarim bo‘lgandir, lekin hislarim doim samimiy edi. Faqat bir marta meni oxirigacha eshitishingni va yana bir imkon berishingni so‘rayman. <br>
+
+Seni yo‘qotishni xohlamayman. Chunki sen hayotimga kirib kelganimdan beri men uchun juda qadrli insonga aylanding. Men sen bilan bo‘lgan har bir lahzani, har bir xotirani qadrlayman. Bunchalik bog‘lanib qolishimni o‘zim ham kutmagandim. <br>
+
+Men shunchaki va'dalar berishni emas, o‘zgarishlarimni amallarim bilan ko‘rsatishni istayman. Hammasini birdaniga emas, asta-sekin to‘g‘rilashga tayyorman. <br>
+
+Senga bosim o‘tkazmoqchi emasman, faqat qalbimdagilarni bilishingni xohladim. Seni chin dildan sevaman va hayotimda borliging men uchun juda katta baxt. ❤️<p>
+        
+        <h4 class="ab-u">Nega aynan sen?!</h4>
+        Chunki sen juda quvnoq, mehribon, samimiy va men uchratgan eng ajoyib insonlardan birisan. Senda shunday bir o‘zgacha iliqlik borki, uni so‘z bilan tushuntirish juda qiyin. Sening tabassuming, kulishing, gapirishing, hatto oddiygina biror narsa haqida hayajonlanib gapirishing ham men uchun juda yoqimli.
+
+Bilasanmi, men seni qadrlashim va sevishim uchun sening boy bo‘lishing, katta yutuqlarga erishishing yoki kimlargadir o‘zingni isbotlashing shart emas. Menga sening borligingning o‘zi yetarli. Chunki men uchun sening qanday inson ekanliging, qalbing, mehring, samimiyliging va o‘zgacha dunyoqarashing muhim.
+
+Sen juda chiroyli qalb egasisan. Ba'zida o‘zingdagi qanchadan-qancha go‘zal fazilatlarni sezmasliging mumkin, lekin men ularning har birini ko‘raman. Sening mehribonliging, boshqalarga bo‘lgan munosabating, quvnoqliging va kichkina narsalardan ham xursand bo‘la olishing meni hayratga soladi.
+
+Men seni boshqalardan ustun bo‘lganing uchun emas, aynan o‘zing bo‘lganing uchun yaxshi ko‘raman. Sen hech kimga o‘xshashing, o‘zingni o‘zgartirishing yoki mukammal bo‘lishing kerak emas. Chunki sening o‘zingda men qadrlaydigan juda ko‘p go‘zal jihatlar bor.
+
+Sening borliging, ovozing, tabassuming, hatto oddiy suhbatlarimiz ham men uchun alohida ahamiyatga ega. Men sen bilan gaplashganimda o‘zimni boshqacha his qilaman. Go‘yo oddiy kunlarim ham sen sababli chiroyliroq bo‘lib qolgandek.
+
+Balki seni qanchalik qadrlashimni so‘zlarim bilan to‘liq yetkazib berolmasman, lekin bir narsani bilishingni istayman: sen men uchun shunchaki yoqtirgan insonim emassan. Sen men hurmat qiladigan, qadrlaydigan, qalbi va borlig‘i bilan yaxshi ko‘radigan insonsan.
+
+Men hayotimda aynan sendek insonni uchratganimdan xursandman. Va agar mendan seni nima uchun sevishimni so‘rashsa, minglab sabablarni aytishim mumkin, lekin ularning barchasi bitta fikrga borib taqaladi: **chunki bu sensan. Aynan sen. Boshqa hech kim emas.** ❤️
+      </div>
+      <div class="next-orbit orbit-one"></div>
+      <div class="next-orbit orbit-two"></div>
+    </section>
+
+
+<div class="choice-buttons">
+
+  <a href="https://212226.vercel.app/" class="choice-btn">
+    <span class="choice-title">Kirib ko'r iltimos</span>
+    <span class="choice-description">Paroli:212226 <br>
+    Buni ko'rgan bo'lishing mumkin lekin e'tibor bermaganing aniq</span>
+  </a>
+
+  <a href="https://212122.vercel.app/" class="choice-btn">
+    <span class="choice-title">Bunga kirmasang bo'lmaydi</span>
+    <span class="choice-description">Paroli:212121 <br>Faqat sen uchun yozilgan so'zlar</span>
+  </a>
+
+  <a href="https://2122-eight.vercel.app/" class="choice-btn">
+    <span class="choice-title">Bu men uchun eng qadrligi!</span>
+    <span class="choice-description">Chunki u yerda sen borsan va xaliyam taymer yoniq.</span>
+  </a>
+
+</div>
+
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
